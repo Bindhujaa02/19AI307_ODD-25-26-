@@ -29,8 +29,8 @@ To write a Java program that demonstrates accessing a static variable using both
  ```
 /*
 Program to implement a Variable scope and Constructor using Java
-Developed by: AASHIKA JAIN
-RegisterNumber: 212224110001
+Developed by: BINDHUJAA S
+RegisterNumber: 212224230038
 */
 ```
 
